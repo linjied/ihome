@@ -1,0 +1,8 @@
+{
+  "name": "智家 Pro",
+  "description": "一个全面的家庭智能管理系统，用于监控物联网设备、能源消耗、安全状态以及 AI 驱动的自动化管理。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
